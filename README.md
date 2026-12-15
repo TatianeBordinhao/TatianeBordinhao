@@ -17,6 +17,7 @@ Estou construindo meu portfólio para registrar minha evolução, compartilhar m
 - Git
 - GitHub
 - Oracle Database
+- Salesforce (em andamento)
  
 ## Projetos
  
