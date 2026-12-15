@@ -37,7 +37,9 @@ Estou aprendendo Salesforce na prática, e estou desenvolvendo um projeto de CRM
 - Automação de Tarefas
 - Git e GitHub
 - Desenvolvimento de Software
+- Salesforce
  
 ## Objetivos
  
 ✅ Evoluir como desenvolvedora
+✅ Evoluir como administradora Salesforce
