@@ -26,6 +26,9 @@ Projeto desenvolvido em Python com foco em automação de tarefas e prática de 
  
 ### ☕ Capacitação Java
 Meu primeiro projeto de programação, desenvolvido durante minha jornada de aprendizado e capacitação em Java.
+
+### 💊 Projeto CRM – Farmácia de Manipulação Fictícia
+Estou aprendendo Salesforce na prática, e estou desenvolvendo um projeto de CRM para uma farmácia fícticia, minha inspiração veio através de minha experiência como farmacêutica
  
 ## Atualmente estudando
  
